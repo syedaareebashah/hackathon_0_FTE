@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "c7479279f817c781",
+    "type": "split",
+    "children": [
+      {
+        "id": "9d0ee814d44acd82",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "25de926170807d9f",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d6e81fbdaa634e6c",
+    "type": "split",
+    "children": [
+      {
+        "id": "61315122a18d1b0f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "970f0a23f9f65697",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "1c762a4f6ef97efe",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ede1d1123d2b0c1c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "689950d05c6dbecc",
+    "type": "split",
+    "children": [
+      {
+        "id": "1a6128f97210637d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "82f2df031e075440",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "22b40edb6cc27786",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "2ed4e89d69f0699e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f5dbf36d1ff4fa17",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "36dba6d486e0010a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "970f0a23f9f65697",
+  "lastOpenFiles": [
+    "Logs/2026-02-17_ceo_briefing.log",
+    "__pycache__/audit_logic.cpython-313.pyc",
+    "__pycache__",
+    "requirements_ceo.txt",
+    "CEO_BRIEFING_AUTONOMOUS.md",
+    "schedule_ceo.py",
+    "generate_briefing.py",
+    "whatsapp_watcher_simple.py",
+    "inspect_whatsapp_chats.py",
+    "secure/whatsapp_session/context/state.json",
+    "secure/whatsapp_session/context",
+    "whatsapp_debug.png",
+    "inspect_whatsapp_page.py",
+    "Briefings/2026-02-17_Monday_Briefing.md",
+    "CEO_BRIEFING_COMPLETE.md",
+    "Briefings/EXAMPLE_COST_OPTIMIZATION_spotify_consolidate.md",
+    "Briefings/EXAMPLE_COST_OPTIMIZATION_adobe_cancel.md",
+    "Briefings/EXAMPLE_2026-02-17_Monday_Briefing.md",
+    "CEO_BRIEFING_DOCUMENTATION.md",
+    "CEO_BRIEFING_QUICKSTART.md",
+    "Agent_Skills/generate-ceo-briefing/SKILL.md",
+    "mcp/whatsapp-mcp/README.md",
+    "WHATSAPP_QUICKSTART.md",
+    "WHATSAPP_SETUP.md",
+    "Agent_Skills/send-approved-whatsapp/SKILL.md",
+    "Agent_Skills/process-whatsapp-message/SKILL.md",
+    "Needs_Action/FILE_test.md.md.md",
+    "CLAUDE.md.md",
+    "Business_Goals.md",
+    "Plans/Plan.md",
+    "env.md",
+    "Inbox/test.md.md",
+    "README_hackathon.md",
+    "Needs_Action/FILE_Untitled.md.md",
+    "Company_Handbook.md",
+    "Welcome.md",
+    "Done/FILE_test.txt.md"
+  ]
+}

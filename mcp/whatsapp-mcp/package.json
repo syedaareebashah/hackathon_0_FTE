@@ -1,0 +1,19 @@
+{
+  "name": "whatsapp-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for WhatsApp Web automation",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "playwright": "^1.40.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

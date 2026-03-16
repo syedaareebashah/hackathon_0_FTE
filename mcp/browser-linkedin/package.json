@@ -1,0 +1,20 @@
+{
+  "name": "browser-linkedin-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for LinkedIn browser automation",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "login": "node login.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "playwright": "^1.40.0",
+    "zod": "^3.22.4"
+  },
+  "keywords": ["mcp", "linkedin", "automation", "browser"],
+  "author": "",
+  "license": "MIT"
+}

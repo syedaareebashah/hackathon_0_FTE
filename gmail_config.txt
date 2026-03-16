@@ -1,0 +1,21 @@
+# SILVER Tier Gmail Integration Configuration
+
+## Required Environment Variables
+export GMAIL_CREDENTIALS_PATH="secure/credentials.json"
+export DRY_RUN="true"  # Set to 'false' when ready for real emails
+
+## Directories that must exist
+mkdir -p secure
+mkdir -p Logs
+mkdir -p Needs_Action
+mkdir -p Approved
+mkdir -p Pending_Approval
+mkdir -p Done
+mkdir -p Plans
+mkdir -p mcp/email-mcp
+
+## Security Notes
+- Never commit credentials to version control
+- Keep DRY_RUN="true" during development
+- Monitor logs in Logs/ directory
+- Processed email IDs saved in secure/processed_ids.json

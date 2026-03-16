@@ -1,0 +1,45 @@
+{
+  "mcpServers": {
+    "email-mcp": {
+      "command": "node",
+      "args": ["mcp/email/index.js"],
+      "env": {
+        "GMAIL_CREDENTIALS_PATH": "secure/gmail_credentials.json",
+        "GMAIL_TOKEN_PATH": "secure/gmail_token.json",
+        "DRY_RUN": "true"
+      }
+    },
+    "browser-fb-ig": {
+      "command": "node",
+      "args": ["mcp/browser-fb-ig/index.js"],
+      "env": {
+        "DRY_RUN": "false"
+      }
+    },
+    "browser-twitter": {
+      "command": "node",
+      "args": ["mcp/browser-twitter/index.js"],
+      "env": {
+        "DRY_RUN": "false"
+      }
+    },
+    "odoo": {
+      "command": "python",
+      "args": ["mcp/odoo-mcp/odoo_mcp.py"],
+      "env": {
+        "ODOO_URL": "http://localhost:8069",
+        "ODOO_DB": "ai_employee_db",
+        "ODOO_USERNAME": "admin",
+        "ODOO_PASSWORD": "admin123",
+        "DRY_RUN": "true"
+      }
+    },
+    "whatsapp-mcp": {
+      "command": "node",
+      "args": ["mcp/whatsapp-mcp/index.js"],
+      "env": {
+        "DRY_RUN": "false"
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+Logs/*.log
+Logs/*.json
+
+# Secure files - NEVER COMMIT THESE!
+secure/
+secure/*
+!secure/.gitkeep
+*.token
+*credentials*.json
+*token*.json
+
+# Node.js - CRITICAL!
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.npm
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+Temp/*.json
+Temp/*.txt
+*.tmp
+*.bak
+*.backup
+
+# Git
+.git/
+
+# Additional security
+*.key
+*.pem
+*.crt
+*.cert
+config.json
+tokens.json
+
+# Session data
+*_session/
+*.session
+
+# Test files (optional - uncomment if you don't want to commit test data)
+# Done/*.md
+# Pending_Approval/*.md
+# Approved/*.md
+# Rejected/*.md

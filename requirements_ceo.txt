@@ -1,0 +1,25 @@
+# CEO Briefing System - Requirements
+
+## Python Dependencies
+
+```
+# Core dependencies
+schedule>=1.1.0
+pytz>=2023.3
+python-frontmatter>=1.0.0
+
+# Already installed (from other features)
+playwright>=1.40.0
+```
+
+## Installation
+
+```bash
+pip install schedule pytz python-frontmatter
+```
+
+## Verification
+
+```bash
+python -c "import schedule, pytz, frontmatter; print('All dependencies installed')"
+```
