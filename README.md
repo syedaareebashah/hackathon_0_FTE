@@ -548,9 +548,9 @@ MIT License - See [LICENSE](LICENSE) file for details
 
 ## 📞 Support
 
-- **GitHub Issues:** [Your GitHub Issues URL]
+- **GitHub Issues:** [https://github.com/syedaareebashah/hackathon_0_FTE/issues]
 - **Documentation:** See docs/ folder
-- **Email:** [Your Email]
+- **Email:** [shahsyedaareeba8@gmail.com]
 
 ---
 
